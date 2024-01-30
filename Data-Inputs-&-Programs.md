@@ -6,3 +6,14 @@ For this project, we downloaded our state’s FIA database and queried out our m
 
 ## USDA Forest Service Forest Vegetation Simulator (FVS)
 In order to run our model, we had to accomplish several objectives using the USDA Forest Service Forest Vegetation Simulator (FVS). Our first step was to organize and query USDA Forest Service Forest Inventory and Analysis (FIA) data for use in FVS. This involved pulling New Jersey FIA data from the most recent inventory cycle (2015-2019). We projected all the FIA data to a common starting year (2023), and then created a variety of different forest management and risk runs in which we’d like to compare the carbon impacts of. We developed our own regeneration model for New Jersey (currently no full-establishment model for the Northeast Region) to capture future forest conditions more accurately. We projected our forest management runs out to the year 2050 and had the program report data on 5-year intervals (2023, 2028, 2033, 2038, 2043, 2048) with additional reporting years of 2030 and 2050 to capture target years for NJ greenhouse gas emissions goals. Once the projections were completed, we utilized data from the FVS carbon table outputs to integrate carbon coefficients from reporting years into the overall model. 
+
+## kcp Files
+
+* Regeneration Model – Full establishment model for the Northeast Region created for New Jersey based on relative density (RDI) 
+
+* [Southern Pine Beetle Model](https://www.fs.usda.gov/foresthealth/applied-sciences/fvs-models/fvs-southernpinebeetle-em.shtml) (we use the SPB_Mtn.kcp version) 
+
+* [Spongy (Gypsy) Moth Model](https://www.fs.usda.gov/foresthealth/applied-sciences/fvs-models/fvs-gypsymoth-em.shtml) (we use the GM_NE_1985.kcp version) 
+
+* Private Lands (adapted from ["Thin to a Cubic Foot Target" kcp](https://www.fs.usda.gov/fvs/software/addfiles/MinHarv.exe )) 
+
