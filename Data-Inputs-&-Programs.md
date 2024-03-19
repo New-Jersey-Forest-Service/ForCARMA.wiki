@@ -6,7 +6,7 @@ For this project, we downloaded our state’s FIA database and queried out our m
 
 ## USDA Forest Service Forest Vegetation Simulator (FVS)
 
-According to the USDA Forest Service, "the Forest Vegetation Simulator (FVS) is a forest growth simulation model. It simulates forest vegetation change in response to natural succession, disturbances, and management. It recognizes all major tree species and can simulate nearly any type of management or disturbance at any time during the simulation. Outputs include tree volumes, biomass, density, canopy cover, harvest yields, fire effects, and much, much more." Essentially, this simulates forest stand growth and projects it into the future. For the purpose of the ForCARMA project, we are focusing on the forest carbon outputs from New Jersey-specific forest management, disturbance, and business as usual projections. This model is intended to be used by forest managers with silvicultural knowledge. 
+The Forest Vegetation Simulator (FVS) is a forest growth simulation model. It simulates forest vegetation change in response to natural succession, disturbances, and management. It recognizes all major tree species and can simulate nearly any type of management or disturbance at any time during the simulation. Outputs include tree volumes, biomass, density, canopy cover, harvest yields, fire effects, and much, much more. Essentially, this model simulates forest stand growth and projects it into the future. For the purpose of the ForCARMA project, we are focusing on the forest carbon outputs from New Jersey-specific forest management, disturbance, and business as usual projections. This model is intended to be used by forest managers with silvicultural knowledge. 
 
 For more information on FVS, how to download it, and how to use it, check out this link: https://www.fs.usda.gov/fvs/
 
@@ -15,6 +15,17 @@ In order to run our model, we had to accomplish several objectives using the USD
 
 ## kcp Files
 
+FVS is a family of forest growth simulation models. It is a system of highly integrated analytical tools that is based upon a body of scientific knowledge developed from decades of natural resources research and experience. Since the development of the first model for northern Idaho in 1973, FVS has evolved into a collection of “variants” which represent different geographic areas across the country. New Jersey utilizes the Northeast variant within FVS.
+
+FVS answers questions about how forest vegetation will change in response to natural succession, disturbances, and proposed management actions. Extensions to the base model are available to assess the effects of insects, disease, and fire. The Fire & Fuels Extension (FFE) includes live tree, dead tree, down dead wood and forest floor biomass information, which can be used to estimate changes in carbon stocks over time.
+The models take one of two forms: (1) FVS model extensions, which are integrated into and interact directly with the base FVS model, or (2) keyword component (kcp) files. Sets of FVS keywords may be saved so you do not have to re-create them each time you start an FVS simulation. These files are called keyword component files, or "addfiles". They may be added to a simulation by simply reading them into the simulation.
+
+In New Jersey, we utilize the Southern Pine Beetle .kcp and the Gypsy Moth (currently referred to as Spongy Moth) .kcp to simulate and project randomized insect outbreaks in our state. These two .kcps were developed by the US Forest Service for use in various regions around the country. The Northeast variant does not have a full-establishment model, meaning that its projections do not take tree or stand regeneration into account. To get more accurate results, our team created a .kcp file (Regeneration Model) to instruct FVS to account for natural tree regeneration in our projected stands. Our regeneration model is currently based on stand density index by forest type group (using Forest Inventory and Analysis forest type groups). Our team also created a .kcp file to simulate private lands forest stewardship, based on data collected by our Private Lands Stewardship Program in the NJ Forest Service. 
+
+We acknowledge that these .kcp files do not necessarily represent what is or will be happening on the ground in our state’s forests. The Gypsy Moth and Southern Pine Beetle event monitors are randomized, and do not take past outbreaks int account. Looking at past defoliation data within the state and comparing it to older data projected forward, we can see that FVS generally under-predicts insect damage, at least in New Jersey. There are many different forms that a regeneration model could take in New Jersey, and we consider this model a work in progress. The private lands kcp file is only representative of management that has occurred on privately owned forest lands within our state’s Forest Stewardship program. It is not reflective of all forest management happening on all privately owned lands throughout the state.
+
+
+### ForCARMA .kcp files
 * Regeneration Model – Full establishment model for the Northeast Region created for New Jersey based on relative density (RDI) 
 
 * [Southern Pine Beetle Model](https://www.fs.usda.gov/foresthealth/applied-sciences/fvs-models/fvs-southernpinebeetle-em.shtml) (we use the SPB_Mtn.kcp version) 
