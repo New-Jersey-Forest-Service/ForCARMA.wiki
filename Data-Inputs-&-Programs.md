@@ -1,8 +1,14 @@
 ## USDA Forest Service Forest Inventory & Analysis (FIA)
 
-The USDA Forest Service collects forest inventory at permanent forest plots located across the country. In New Jersey, we have FIA plots inventoried at 2x intensity on a 5-year rolling schedule (1/5 of the state’s FIA plots are inventoried each year). We have 715 plots total, approximately 1 plot per every 3,000 acres. 
+The USDA Forest Service Forest Inventory and Analysis (FIA) program collects, processes, analyzes and reports on data necessary for assessing the extent and condition of forest resources across the United States. The program delivers current, consistent, and credible information about the status of forests and forest resources by continually collecting and analyzing data about US forests and the values they provide. FIA  1) collects annualized data relating to forest resources, health, and ownership, 2) collects and analyzes a consistent core set of ecological data on all forests to view trends over time, and 3) utilizes new and emerging technologies to acquire data through remote sensing and field activities.
+
+For more information on the FIA program, check out this link: https://www.fs.usda.gov/research/programs/fia 
+
+In New Jersey, we have FIA plots inventoried at 2x intensity on a 5-year rolling schedule (1/5 of the state’s FIA plots are inventoried each year). We have 715 plots total, approximately 1 plot per every 3,000 acres. 
 
 For this project, we downloaded our state’s FIA database and queried out our most recent FIA 5-year data cycle (2015-2019) using SQLiteStudio (3.3.2). Using the conditions tables, we ensured that the FVS_StandInit_Cond, FVS_PlotInit_Plot, and FVS_TreeInit_Cond all aligned with the chosen data years, and then exported the database to be projected in the Forest Vegetation Simulator (FVS). 
+
+To download your state's FIA data, visit this link: https://apps.fs.usda.gov/fia/datamart/datamart.html
 
 ## USDA Forest Service Forest Vegetation Simulator (FVS)
 
