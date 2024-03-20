@@ -15,6 +15,7 @@ To download your state's FIA data, visit this link: https://apps.fs.usda.gov/fia
 The Forest Vegetation Simulator (FVS) is a forest growth simulation model. It simulates forest vegetation change in response to natural succession, disturbances, and management. It recognizes all major tree species and can simulate nearly any type of management or disturbance at any time during the simulation. Outputs include tree volumes, biomass, density, canopy cover, harvest yields, fire effects, and much, much more. Essentially, this model simulates forest stand growth and projects it into the future. For the purpose of the ForCARMA project, we are focusing on the forest carbon outputs from New Jersey-specific forest management, disturbance, and business as usual projections. This model is intended to be used by forest managers with silvicultural knowledge. 
 
 For more information on FVS, how to download it, and how to use it, check out this link: https://www.fs.usda.gov/fvs/
+
 To take the FVS self-paced training, check out this link: https://www.fs.usda.gov/fvs/training/selfpaced.shtml
 
 ### DISCLAIMER: FVS will not alert you if you've simulated unrealistic management actions!! Only trained forestry professionals equipped to recognize appropriate input data and recognize when solutions/output indicate issues in input data or projections.
