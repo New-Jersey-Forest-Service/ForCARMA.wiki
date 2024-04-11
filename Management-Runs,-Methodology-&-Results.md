@@ -54,8 +54,7 @@ ApriFn = Private Acres for forest type n
 N = total # of Forest type groups
 
 ### Yield Curves
-![LabConditions Develop](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/10f5396c-4a63-45ae-9b9c-adb9c73e58db)
-![Development](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/109a46ba-d10e-4210-961e-afe3bc1c858a)
+**We found a mistake in our calculations and are working to correct it! Please hold...**
 
 
 ## Private Lands Stewardship Program
