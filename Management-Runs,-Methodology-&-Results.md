@@ -38,7 +38,7 @@ In this scenario, we only applied forest conversion/development to privately own
 FVS was not used for the forest management portion of this scenario. We only utilized the existing “Lab Conditions” coefficients for this scenario and assumed an entire loss of forested acreage as a result of forest development into the future. We aren't managing land in this scenario, so there are no additional forest management-based carbon coefficients to go with the lab conditions carbon coefficients.
 
 ### Output Methodology 
-Since we applied this scenario to private forest lands, we proportioned the number of developed acres per year by forest type group so we would know how many acres to "develop" in each forest type group in each year. Once we figured out how many acres would be developed each year, we multiplied the "lab conditions" carbon coefficients by the acres developed (from one reporting year to the next) to figure out how much carbon we would lose for the next reporting year. We then subtracted the developed acres from the total acres and multiplied the result by the "lab conditions" carbon coefficient to figure out how much carbon there was in undeveloped forests in that reporting year. To get net carbon we subtracted carbon lost due to development from total carbon. We repeated this for each reporting year, making sure to adjust the number of developed acres based on how many years have passed between reporting cycles. We ran two different development scenarios where forests were converted to non-forest uses at 4,051 ac/yr and 6,051 ac/yr.  
+Since we applied this scenario to private forest lands, we proportioned the number of developed acres per year by forest type group so we would know how many acres to "develop" in each forest type group in each year. We excluded more wetlands-centric forest type groups (oak/gum/cypress & elm/ash/cottonwood) from this scenario as wetlands are unlikely to be developed. Once we figured out how many acres would be developed each year, we multiplied the "lab conditions" carbon coefficients by the acres developed (from one reporting year to the next) to figure out how much carbon we would lose for the next reporting year. We then subtracted the developed acres from the total acres and multiplied the result by the "lab conditions" carbon coefficient to figure out how much carbon there was in undeveloped forests in that reporting year. To get net carbon we subtracted carbon lost due to development from total carbon. We repeated this for each reporting year, making sure to adjust the number of developed acres based on how many years have passed between reporting cycles. We ran two different development scenarios where forests were converted to non-forest uses at 4,051 ac/yr and 6,051 ac/yr.  
 
 ### Calculation (For each reporting year) 
 
@@ -54,7 +54,9 @@ ApriFn = Private Acres for forest type n
 N = total # of Forest type groups
 
 ### Yield Curves
-**We found a mistake in our calculations and are working to correct it! Please hold...**
+![Develop](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/1d3673a0-7570-4866-88c9-5fa8302791a6)
+
+*As of 4/12/24 this is a new set of yield curves! We realized a major error in our previous version (it was not taking forest growth into account), and have corrected it. 
 
 
 ## Private Lands Stewardship Program
