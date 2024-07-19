@@ -40,7 +40,7 @@ This executable is run within the command line. The commands to produce the scen
 
 Where NetCarbon_Scenario.csv is the file that will have your outputs: scenario carbon, non-scenario carbon, and net carbon. You can name your export file whatever you want, as long as it ends in ‘.csv’
 
-Once Net Carbon is calculated for your scenario, you can sum the net carbon metrics across individual years (add all MgmtID net carbons for 2023 together, 2028 together, so on and so forth), and graph them against the Lab Conditions net carbon numbers to see the impact the scenario has compared to the lab conditions.
+Once Net Carbon is calculated for your scenario, you can sum the net carbon metrics across individual years (add all MgmtID net carbons for 2024 together, 2029 together, so on and so forth), and graph them against the Lab Conditions net carbon numbers to see the impact the scenario has compared to the lab conditions.
 
 
 ## Lab Conditions
@@ -49,7 +49,7 @@ We first conducted a “baseline” run in FVS that can be compared with all oth
 
 ### Within FVS  
 
-For each FIA forest type group, inventory data is projected from data collection years 2015-2019 to a common starting year, 2023, and then out to the year 2050 with no active forest management simulated within FVS. We utilized 5-year reporting intervals, plus the years 2030 & 2050 (for Global Warming Response Act reporting comparisons). The regeneration model (.kcp) was utilized in this run.
+For each FIA forest type group, inventory data is projected from data collection years 2017-2021 to a common starting year, 2024, and then out to the year 2050 with no active forest management simulated within FVS. We utilized 5-year reporting intervals, plus the years 2030 & 2050 (for Global Warming Response Act reporting comparisons). The regeneration model (.kcp) was utilized in this run.
 
 ### Run Details / Assumptions Made
 * This run utilized total acres for each forest type group across the state
@@ -71,7 +71,7 @@ FVS was not used for the forest management portion of this scenario. We only uti
 * Acreage .csv file includes how many acres were actually developed (NOT the residual acres!)
 * To get an appropriate rate of development, we used data from Lathrop & Hasse’s [2016](https://scholarship.libraries.rutgers.edu/esploro/outputs/report/991031549947104646) and [2020](/https://www.nj.gov/gspt/pdf/Reports/Rowan_RutgersCHANGINGLANDSCAPES2010OpenSpaceReport.pdf) papers, where they reported the annual acres of forest land converted to non-forest uses from 2007-2012 (T4; 3,894 ac forest conversion annually) and 2012-2015 (T5; 4,209 ac annually). The number of acres developed during these two time periods were averaged together (average = 4,051 acres) and implemented in our modeling effort as the average forested acres lost to development each year in New Jersey. 
 * We recognize that this data is likely not representative of present-day land conversion/development in the state, but it is the most recent and localized data available. 
-* We also recognize that by averaging the two development rates together and applying the result to each year from 2023 to 2050, we are implying that the rate of development is linear over time, which is not realistic.
+* We also recognize that by averaging the two development rates together and applying the result to each year from 2024 to 2050, we are implying that the rate of development is linear over time, which is not realistic.
 
 ### Yield Curves
 ![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/b88c176a-c761-4f5d-84bc-f54bfc4630b5)
@@ -95,14 +95,14 @@ Yield curve coming soon!
 In this scenario, we incorporate the New Jersey Forest Fire Service goal of prescribed burning 20,000 acres across New Jersey each year. The 20,000 acre goal is inclusive of both forest and grassland prescribed burns.
 
 ### Within FVS  
-* Prescribed burn was implemented before green-up (fall burns yield the same coefficients in our forest type groups), with regeneration .kcp  turned on; 
+* Prescribed burn was implemented before green-up (fall burns yield the same coefficients in our forest type groups), with regeneration .kcp  turned on, on a 7-year burning rotation; 
 * Prescribed burn was only applied to forest type groups 160 (Loblolly/Shortleaf) & 400 (Oak/Pine) because they are the most common forest type groups to be prescribed burned; 
-* Prescribed burn implementation starting year 2023, 5-year reporting cycle plus 2030 & 2050 (for GWRA reporting comparisons)
+* Prescribed burn implementation starting year 2024, 5-year reporting cycle plus 2030 & 2050 (for GWRA reporting comparisons)
 
 ### Run Details / Assumptions Made
 * The NJ Forest Fire Service has a goal of prescribed burning 20,000 acres per year (forest lands AND grasslands!)
 * Based on NJFFS data from the 2024 burn season, acreage burned was proportioned between the two forest type groups (Forest Fire does not keep records of what forest types each burn is performed in, so we made the assumption that forested prescribed burns occurring in northern NJ were happening in the Oak/Pine forest type group, and that burns occurring in central and southern NJ were occurring in both forest type groups)
-* Knowing that the RxB goal is 20,000 acres and the average prescribed burn rotation length in New Jersey is about 7 years, we implemented one 7-year rotation where we burn 140,000 acres in year 1 (2023) and every 7 years following. We did it this way so that we wouldn't have 7 batches of different RxB coefficients.
+* Knowing that the RxB goal is 20,000 acres and the average prescribed burn rotation length in New Jersey is about 7 years, we implemented one 7-year rotation where we burn 140,000 acres in year 1 (2024) and every 7 years following. We did it this way so that we wouldn't have 7 batches of different RxB coefficients.
 
 ### Yield Curves
 ![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/8b4e7c28-41e2-40e9-b448-e35f5c28cbcb)
@@ -112,14 +112,14 @@ In this scenario, we incorporate the New Jersey Forest Fire Service goal of pres
 In this scenario, we incorporate the New Jersey Forest Fire Service goal of prescribed burning 20,000 acres across New Jersey each year. The 20,000 acre goal is inclusive of both forest and grassland prescribed burns.
 
 ### Within FVS  
-* Wildfire implemented at 80 degrees F with winds at 20 mph
-* 3 different wildfire runs were implemented, each with wildfires occurring at different years (2028, 2038, 2048) so that we have appropriate carbon coefficient for the beginning, middle, and end of our reporting cycle; 
-* Starting year 2023, 5-year reporting cycle plus 2030 & 2050 (for GWRA reporting comparisons)
+* Wildfire implemented at 80 degrees F with winds at 20 mph (there is no wildfire option for simulation in FVS. We simulate wildfire as a prescribed burn, but change the wind, moisture, temperature, and percent of stand area burned to mirror standard NJ wildfire conditions)
+* 3 different wildfire runs were implemented, each with wildfires occurring at different years (2029, 2039, 2049) so that we have appropriate carbon coefficient for the beginning, middle, and end of our reporting cycle; 
+* Starting year 2024, 5-year reporting cycle plus 2030 & 2050 (for GWRA reporting comparisons)
 
 ### Run Details / Assumptions Made
-* 3 different wildfires implemented in 3 different FVS runs- one in 2028, one in 2038, and one in 2048
-* Coefficients from each fire were applied to surrounding years (2028 coefficients applied to 2023-2034; 2038 coefficients applied to 2035-2046; 2048 coefficients applied to 2047-2058)
-* Acreages were taken from historic wildfire data (1988-2023) and applied forward. (ex: 2023 wildfire used 1988 fire acres, 2030 wildfire used 1995 acres, etc.)
+* 3 different wildfires implemented in 3 different FVS runs- one in 2029, one in 2039, and one in 2049
+* Coefficients from each fire were applied to surrounding years (2029 coefficients applied to 2024-2034; 2039 coefficients applied to 2035-2046; 2049 coefficients applied to 2047-2058)
+* Acreages were taken from historic wildfire data (1988-2023) and applied forward. (ex: 2024 wildfire used 1989 fire acres, 2030 wildfire used 1995 acres, etc.)
 * Only forest type groups 160 & 400 had wildfires applied to them
 * Historic wildfire data collected by researcher Inga La Puma was split between northern, central, and southern NJ (All northern NJ wildfires assumed to have occurred in Oak/Pine forest type group; wildfires occurring in central and southern NJ had acres split between the Oak/Pine and Loblolly/Shortleaf Pine forest type groups)
 
