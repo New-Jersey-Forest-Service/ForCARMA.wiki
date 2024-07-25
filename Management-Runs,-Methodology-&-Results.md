@@ -56,7 +56,8 @@ For each FIA forest type group, inventory data is projected from data collection
 
 
 ### Yield Curve 
-![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/d9477b54-8046-458c-80da-21b93d10a596)
+![image](https://github.com/user-attachments/assets/7da1908d-3068-43d2-9bbb-0d45116aeeb6)
+
 
 
 ## Development
@@ -74,7 +75,8 @@ FVS was not used for the forest management portion of this scenario. We only uti
 * We also recognize that by averaging the two development rates together and applying the result to each year from 2024 to 2050, we are implying that the rate of development is linear over time, which is not realistic.
 
 ### Yield Curves
-![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/b88c176a-c761-4f5d-84bc-f54bfc4630b5)
+![image](https://github.com/user-attachments/assets/bf778449-5a9b-4751-b9fb-e7f895594816)
+
 
 
 ## Private Lands Stewardship Program
@@ -105,7 +107,8 @@ In this scenario, we incorporate the New Jersey Forest Fire Service goal of pres
 * Knowing that the RxB goal is 20,000 acres and the average prescribed burn rotation length in New Jersey is about 7 years, we implemented one 7-year rotation where we burn 140,000 acres in year 1 (2024) and every 7 years following. We did it this way so that we wouldn't have 7 batches of different RxB coefficients.
 
 ### Yield Curves
-![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/8b4e7c28-41e2-40e9-b448-e35f5c28cbcb)
+![image](https://github.com/user-attachments/assets/1d7be783-5caa-46cb-b8e7-bb200eea6063)
+
 
 
 ## Wildfire
@@ -124,7 +127,8 @@ In this scenario, we incorporate the New Jersey Forest Fire Service goal of pres
 * Historic wildfire data collected by researcher Inga La Puma was split between northern, central, and southern NJ (All northern NJ wildfires assumed to have occurred in Oak/Pine forest type group; wildfires occurring in central and southern NJ had acres split between the Oak/Pine and Loblolly/Shortleaf Pine forest type groups)
 
 ### Yield Curves
-![image](https://github.com/New-Jersey-Forest-Service/ForCARMA/assets/101826099/deb37d0b-8382-4052-b039-9b86d40c0b3e)
+![image](https://github.com/user-attachments/assets/abc9036d-d5f8-4a10-b149-884a710df5f3)
+
 
 
 ## Business As Usual
@@ -135,7 +139,8 @@ New Jersey’s forests are being consistently impacted by disturbances such as d
 * Since all of these scenarios were run individually in FVS, the results from each risk scenario are occurring as if each risk is happening singularly, with nothing else (disturbance, management, etc.) occurring on the landscape at the same time. If these scenarios were able to be combined within FVS (they are not), carbon coefficients might be lower, as forest stands would likely be more impacted with multiple risk factors occurring at a time, or through time within the same stand.
 
 ### Yield Curves
-Yield Curve coming soon!
+![image](https://github.com/user-attachments/assets/ed57c69b-90da-44b2-9f2a-ad4f1cc1e591)
+
 
 
 
