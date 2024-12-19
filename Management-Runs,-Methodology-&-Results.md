@@ -85,10 +85,10 @@ For this scenario, we looked specifically at privately owned acres that are enro
 ### Within FVS  
 We implemented a thinning throughout a diameter at breast height (DBH) range by a specific volume per acre per year for the forest management prescription. The DBH range was 12-20 inches (the size of trees most commonly cut on private lands according to NJFS Private Lands staff and analysis of Forest Stewardship Plans/Woodland Management Plans) across all tree species. A minimum harvest level of 6 cubic feet per acre per year was therefore prescribed and modeled.
 
-### ### Run Details / Assumptions Made
-•	In this scenario, we assume that is the harvesting on all private lands is .06 cords/acre/year or 6 cubic feet of wood (one cord is equal to 128 cubic feet, measured as a pile 8 feet long, 4 feet high and 4 feet wide, to exclude air space we assumed 90 cubic feet per cord).  
-o	We acknowledge that harvesting .06 cords of wood per acre per year is not implemented on every privately owned forested acre and is definitely not the only type of forest management being implemented on private forest lands in New Jersey. However, until further information is incorporated, this will be the first attempt at incorporating a private lands forest management scenario. 
-o	This forest management scenario is based on data from our Private Lands Forest Stewardship and Farmland Assessment Programs, where we can see that private landowners harvest an average of .06 cords of wood per acre per year
+### Run Details / Assumptions Made
+*	In this scenario, we assume that is the harvesting on all private lands is .06 cords/acre/year or 6 cubic feet of wood (one cord is equal to 128 cubic feet, measured as a pile 8 feet long, 4 feet high and 4 feet wide, to exclude air space we assumed 90 cubic feet per cord).  
+*	We acknowledge that harvesting .06 cords of wood per acre per year is not implemented on every privately owned forested acre and is definitely not the only type of forest management being implemented on private forest lands in New Jersey. However, until further information is incorporated, this will be the first attempt at incorporating a private lands forest management scenario. 
+*	This forest management scenario is based on data from our Private Lands Forest Stewardship and Farmland Assessment Programs, where we can see that private landowners harvest an average of .06 cords of wood per acre per year
 
 ### Yield Curves
 Yield curve coming soon!
@@ -112,7 +112,7 @@ In this scenario, we incorporate the New Jersey Forest Fire Service goal of pres
 
 
 ## Wildfire
-In this scenario, we incorporate the New Jersey Forest Fire Service goal of prescribed burning 20,000 acres across New Jersey each year. The 20,000 acre goal is inclusive of both forest and grassland prescribed burns.
+On average, New Jersey sees approximately 7,000 acres of wildfire each year. The forested acreage burned every year in wildfires differs depending on conditions, and acres burned can be well above or below the 7,000 acre threshold. Since FVS cannot simulate wildfires, we adapt the prescribed burn implementation to reflect wildfire conditions.
 
 ### Within FVS  
 * Wildfire implemented at 80 degrees F with winds at 20 mph (there is no wildfire option for simulation in FVS. We simulate wildfire as a prescribed burn, but change the wind, moisture, temperature, and percent of stand area burned to mirror standard NJ wildfire conditions)
